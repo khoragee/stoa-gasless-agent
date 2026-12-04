@@ -1,0 +1,16 @@
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+keystore/
+
+# deps and local output
+node_modules/
+runs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

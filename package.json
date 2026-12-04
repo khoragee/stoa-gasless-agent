@@ -1,0 +1,28 @@
+{
+  "name": "stoa-gasless-agent",
+  "version": "1.0.0",
+  "description": "An AI agent that buys a paid Stoa agent service on Robinhood Chain with a gasless USDG EIP-3009 authorization (x402 style). The payer never needs ETH.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "wallets": "node dist/new-wallets.mjs",
+    "check": "node dist/check.mjs",
+    "sign-message": "node dist/sign-message.mjs",
+    "agent": "node dist/agent.mjs",
+    "pay": "node dist/agent.mjs --no-llm",
+    "test": "node --test dist/offline.test.mjs dist/fallback.test.mjs",
+    "build": "node build.mjs",
+    "test:src": "node --test test/offline.test.mjs test/fallback.test.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.69.0",
+    "viem": "^2.58.8"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
